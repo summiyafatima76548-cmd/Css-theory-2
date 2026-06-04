@@ -1,0 +1,35 @@
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* Element Selector */
+h2 {
+    color: blue;
+}
+
+/* Class Selector */
+.highlight {
+    background-color: yellow;
+}
+
+/* ID Selector */
+#main-heading {
+    color: red;
+}
+
+/* Group Selector */
+h1, h2, p {
+    font-family: Arial, sans-serif;
+}
+
+/* Descendant Selector */
+div p {
+    color: green;
+}
+
+/* Child Selector */
+div > p {
+    font-weight: bold;
+}
